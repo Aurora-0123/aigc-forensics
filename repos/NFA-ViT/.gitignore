@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Pretrained weights (large files >100MB)
+# Download from: https://github.com/clpbc/br-gen
+pretrained_weights/*.pth

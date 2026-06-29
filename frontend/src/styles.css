@@ -1,0 +1,293 @@
+:root {
+  color: #172033;
+  background: #f4f7fb;
+  font-family: Inter, "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  padding: 10px 14px;
+}
+
+button:disabled {
+  background: #b8c2d6;
+  cursor: not-allowed;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.hero {
+  align-items: center;
+  background: linear-gradient(135deg, #102a56, #2563eb);
+  border-radius: 22px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 28px;
+}
+
+.hero h1,
+.detail-header h2,
+.panel-title h2 {
+  margin: 0;
+}
+
+.subtitle {
+  color: #dbeafe;
+  margin: 10px 0 0;
+}
+
+.eyebrow {
+  color: #8fb5ff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+}
+
+.hero-card,
+.stat-card,
+.case-panel,
+.detail-panel,
+.metric-grid article,
+.stage-cards article {
+  background: white;
+  border: 1px solid #dfe7f3;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgb(15 23 42 / 6%);
+}
+
+.hero-card {
+  color: #102a56;
+  min-width: 160px;
+  padding: 18px;
+  text-align: center;
+}
+
+.hero-card strong {
+  display: block;
+  font-size: 42px;
+}
+
+.stats-grid,
+.metric-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 20px;
+}
+
+.stat-card,
+.metric-grid article {
+  padding: 16px;
+}
+
+.stat-card span,
+.metric-grid span,
+.hero-card span {
+  color: #64748b;
+  display: block;
+  font-size: 13px;
+}
+
+.stat-card strong,
+.metric-grid strong {
+  display: block;
+  font-size: 26px;
+  margin-top: 8px;
+}
+
+.workspace {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 380px minmax(0, 1fr);
+}
+
+.case-panel,
+.detail-panel {
+  padding: 18px;
+}
+
+.case-panel {
+  max-height: calc(100vh - 240px);
+  overflow: auto;
+  position: sticky;
+  top: 16px;
+}
+
+.panel-title,
+.detail-header,
+.case-row,
+.pager {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.filters {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.filters input,
+.filters select {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+}
+
+.case-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.case-list li {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  padding: 12px;
+}
+
+.case-list li.active {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+
+.case-meta,
+.case-list code,
+.muted {
+  color: #64748b;
+}
+
+.case-list code {
+  display: block;
+  font-size: 12px;
+  margin-top: 6px;
+  word-break: break-all;
+}
+
+.pager {
+  margin-top: 14px;
+}
+
+.detail-header {
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+}
+
+.job {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 10px;
+  color: #047857;
+  padding: 10px;
+}
+
+.image-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+figure {
+  background: #0f172a;
+  border-radius: 14px;
+  margin: 0;
+  overflow: hidden;
+}
+
+figure img {
+  aspect-ratio: 1 / 1;
+  display: block;
+  object-fit: contain;
+  width: 100%;
+}
+
+figcaption {
+  background: white;
+  color: #334155;
+  font-size: 14px;
+  padding: 10px;
+}
+
+.stage-cards {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 18px;
+}
+
+.stage-cards article {
+  padding: 16px;
+}
+
+.stage-cards h3 {
+  margin: 0 0 10px;
+}
+
+.stage-cards p {
+  color: #475569;
+  margin: 8px 0;
+  word-break: break-all;
+}
+
+.error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  color: #b91c1c;
+  padding: 10px;
+}
+
+.empty {
+  min-height: 320px;
+}
+
+@media (max-width: 1100px) {
+  .workspace,
+  .stats-grid,
+  .metric-grid,
+  .image-grid,
+  .stage-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .case-panel {
+    max-height: none;
+    position: static;
+  }
+
+  .hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
