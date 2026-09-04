@@ -1,0 +1,189 @@
+[
+  {
+    "asset_id": "dataset.tgif.masks",
+    "kind": "dataset",
+    "title": "TGIF masks",
+    "target_path": "data/tgif/masks",
+    "required": true,
+    "source": "https://cloud.ilabt.imec.be/index.php/s/xEeAzrY7ES9KA8o",
+    "purpose": "Ground-truth masks for TGIF SD2 and Firefly localized splice samples.",
+    "notes": "Download the TGIF package and extract the masks directory."
+  },
+  {
+    "asset_id": "dataset.tgif.original",
+    "kind": "dataset",
+    "title": "TGIF original images",
+    "target_path": "data/tgif/original",
+    "required": true,
+    "source": "https://cloud.ilabt.imec.be/index.php/s/xEeAzrY7ES9KA8o",
+    "purpose": "Original COCO-derived images for metadata and visual reference.",
+    "notes": "Extract the original directory from the TGIF package."
+  },
+  {
+    "asset_id": "dataset.tgif.sd2_sp",
+    "kind": "dataset",
+    "title": "TGIF SD2-sp",
+    "target_path": "data/tgif/sd2-sp",
+    "required": true,
+    "source": "https://cloud.ilabt.imec.be/index.php/s/xEeAzrY7ES9KA8o",
+    "purpose": "Candidate localized SD2 cases.",
+    "notes": "Only the localized splice subset is needed; SDXL is intentionally excluded."
+  },
+  {
+    "asset_id": "dataset.tgif.firefly_ps_sp",
+    "kind": "dataset",
+    "title": "TGIF PS-sp / Firefly",
+    "target_path": "data/tgif/ps-sp",
+    "required": true,
+    "source": "https://cloud.ilabt.imec.be/index.php/s/xEeAzrY7ES9KA8o",
+    "purpose": "Candidate localized Firefly/Photoshop cases.",
+    "notes": "The family label exposed by this project is Firefly."
+  },
+  {
+    "asset_id": "dataset.tgif2.masks_flux",
+    "kind": "dataset",
+    "title": "TGIF2 FLUX masks",
+    "target_path": "data/tgif2/masks-flux",
+    "required": true,
+    "source": "https://cloud.ilabt.imec.be/index.php/s/KG48tLZZzifC5WE",
+    "purpose": "Masks for TGIF2 FLUX localized samples.",
+    "notes": "Keep TGIF masks as well because TGIF2 documentation notes that some sp masks remain in the original masks folder."
+  },
+  {
+    "asset_id": "dataset.tgif2.original_flux",
+    "kind": "dataset",
+    "title": "TGIF2 original-flux images",
+    "target_path": "data/tgif2/original-flux",
+    "required": true,
+    "source": "https://cloud.ilabt.imec.be/index.php/s/KG48tLZZzifC5WE",
+    "purpose": "Original images corresponding to FLUX crops.",
+    "notes": "FLUX crops may differ from TGIF because dimensions must be divisible by 16."
+  },
+  {
+    "asset_id": "dataset.tgif2.flux1schnell_sp",
+    "kind": "dataset",
+    "title": "TGIF2 FLUX.1 schnell-sp",
+    "target_path": "data/tgif2/flux1schnell-sp",
+    "required": true,
+    "source": "https://cloud.ilabt.imec.be/index.php/s/KG48tLZZzifC5WE",
+    "purpose": "Candidate FLUX family samples from schnell.",
+    "notes": "Retain generator_subtype metadata as flux1schnell."
+  },
+  {
+    "asset_id": "dataset.tgif2.flux1dev_sp",
+    "kind": "dataset",
+    "title": "TGIF2 FLUX.1 dev-sp",
+    "target_path": "data/tgif2/flux1dev-sp",
+    "required": true,
+    "source": "https://cloud.ilabt.imec.be/index.php/s/KG48tLZZzifC5WE",
+    "purpose": "Candidate FLUX family samples from dev.",
+    "notes": "Retain generator_subtype metadata as flux1dev."
+  },
+  {
+    "asset_id": "dataset.tgif2.flux1filldev_sp",
+    "kind": "dataset",
+    "title": "TGIF2 FLUX.1 fill-dev-sp",
+    "target_path": "data/tgif2/flux1filldev-sp",
+    "required": true,
+    "source": "https://cloud.ilabt.imec.be/index.php/s/KG48tLZZzifC5WE",
+    "purpose": "Candidate FLUX family samples from fill-dev.",
+    "notes": "Retain generator_subtype metadata as flux1filldev."
+  },
+  {
+    "asset_id": "dataset.br_gen.stuff_val",
+    "kind": "dataset",
+    "title": "BR-Gen Stuff validation subset",
+    "target_path": "data/br-gen/BRGen-Stuff-Val",
+    "required": false,
+    "source": "https://pan.baidu.com/s/180LOvt-xMkTwU5mTsCYCew",
+    "purpose": "Optional stage-one smoke reproduction for the original NFA-ViT/BR-Gen code.",
+    "notes": "Password in BR-Gen README: cclp. Not part of the curated TGIF/TGIF2 case library."
+  },
+  {
+    "asset_id": "checkpoint.nfa_vit.full",
+    "kind": "checkpoint",
+    "title": "Full NFA-ViT checkpoint",
+    "target_path": "assets/checkpoints/nfa-vit/checkpoint-9999.pth",
+    "required": true,
+    "source": "Baidu Netdisk: https://pan.baidu.com/s/1mqmMeoTzJf0TuIy17N6PFQ password cclp",
+    "purpose": "Stage-one formal image-level tampering probability with classification head.",
+    "notes": "The current modified detector only contains an auxiliary noiseprint path; this full checkpoint is still required."
+  },
+  {
+    "asset_id": "checkpoint.nfa_vit.noiseprint",
+    "kind": "checkpoint",
+    "title": "NFA-ViT DnCNN noiseprint",
+    "target_path": "assets/checkpoints/nfa-vit/noiseprint.pth",
+    "required": true,
+    "source": "Baidu Netdisk: https://pan.baidu.com/s/1mqmMeoTzJf0TuIy17N6PFQ password cclp; current workspace also has repos/NFA-ViT/noiseprint.pth",
+    "purpose": "Noise extractor initialization for NFA-ViT and auxiliary heatmap fallback.",
+    "notes": "A copy exists in repos/NFA-ViT/noiseprint.pth in the current workspace."
+  },
+  {
+    "asset_id": "checkpoint.nfa_vit.segformer_b0",
+    "kind": "checkpoint",
+    "title": "SegFormer B0 pretrained weights",
+    "target_path": "assets/checkpoints/nfa-vit/segformer_b0_backbone_weights.pth",
+    "required": true,
+    "source": "Baidu Netdisk: https://pan.baidu.com/s/1mqmMeoTzJf0TuIy17N6PFQ password cclp",
+    "purpose": "NFA-ViT noise backbone initialization."
+  },
+  {
+    "asset_id": "checkpoint.nfa_vit.segformer_b2",
+    "kind": "checkpoint",
+    "title": "SegFormer B2 pretrained weights",
+    "target_path": "assets/checkpoints/nfa-vit/segformer_b2_backbone_weights.pth",
+    "required": true,
+    "source": "Baidu Netdisk: https://pan.baidu.com/s/1mqmMeoTzJf0TuIy17N6PFQ password cclp",
+    "purpose": "NFA-ViT image backbone initialization."
+  },
+  {
+    "asset_id": "checkpoint.mesorch.full",
+    "kind": "checkpoint",
+    "title": "Mesorch formal checkpoint",
+    "target_path": "assets/checkpoints/mesorch/mesorch-98.pth",
+    "required": true,
+    "source": "Google Drive: https://drive.google.com/drive/folders/1jwYv-S3HAZqzz0YxM9bJynBiPv-O9-6x?usp=sharing; Baidu Drive: https://pan.baidu.com/s/13Byzl5kFc_vZHX8SNe6gGg?pwd=meso",
+    "purpose": "Stage-two pixel-level localization."
+  },
+  {
+    "asset_id": "checkpoint.mesorch.segformer_b3",
+    "kind": "checkpoint",
+    "title": "SegFormer MIT-B3 pretrained weights for Mesorch training",
+    "target_path": "assets/checkpoints/mesorch/mit_b3.pth",
+    "required": false,
+    "source": "NVlabs SegFormer GitHub: https://github.com/NVlabs/SegFormer",
+    "purpose": "Only needed if retraining Mesorch. Inference with ckpt_mesorch/mesorch-98.pth does not require this file.",
+    "notes": "Keep it optional for the server demo inference path."
+  },
+  {
+    "asset_id": "checkpoint.attribution.trained",
+    "kind": "checkpoint",
+    "title": "Trained mask-family attribution checkpoint",
+    "target_path": "assets/checkpoints/attribution/mask_family_attributor.pth",
+    "required": true,
+    "source": "Train locally from TGIF/TGIF2 after assets are installed",
+    "purpose": "Stage-three SD2/FLUX/Firefly attribution using Mesorch predicted masks.",
+    "notes": "This is not expected to exist before stage-two/three training is run."
+  },
+  {
+    "asset_id": "checkpoint.attribution.timm_backbone_cache",
+    "kind": "checkpoint",
+    "title": "timm ImageNet backbone cache",
+    "target_path": "assets/checkpoints/timm",
+    "required": false,
+    "source": "timm/HuggingFace model cache",
+    "purpose": "Offline training or inference for the attribution backbone.",
+    "notes": "Optional if the Linux server can download pretrained timm weights during setup."
+  },
+  {
+    "asset_id": "runtime.linux_cuda_32gb",
+    "kind": "runtime",
+    "title": "Linux CUDA runtime with 32 GB vGPU",
+    "target_path": "Linux server",
+    "required": true,
+    "source": "Project server",
+    "purpose": "Official training, calibration, bulk screening, and acceptance.",
+    "notes": "Windows RTX 5070 8 GB remains optional and unverified."
+  }
+]

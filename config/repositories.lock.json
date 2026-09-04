@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "repositories": [
+    {
+      "name": "BR-Gen-original",
+      "path": "repos/BR-Gen-original",
+      "remote": "https://github.com/clpbc/BR-Gen.git",
+      "commit": "4ced0e0966e96b9bd637cb34aa4ab8ab8eade782",
+      "role": "Original BR-Gen / NFA-ViT reference implementation"
+    },
+    {
+      "name": "NFA-ViT",
+      "path": "repos/NFA-ViT",
+      "remote": "https://github.com/k4N0SAKU/NFA-ViT.git",
+      "commit": "0d93e00f3b08c889138d6688d18bf2bb2c915ea6",
+      "role": "Modified stage-one detector workspace"
+    },
+    {
+      "name": "Mesorch-original",
+      "path": "repos/Mesorch-original",
+      "remote": "https://github.com/scu-zjz/Mesorch.git",
+      "commit": "2ae9cb3e9ad21218c48e11353a0164eda5443d9c",
+      "role": "Original stage-two localization implementation"
+    },
+    {
+      "name": "Mesorch-modified",
+      "path": "repos/Mesorch-modified",
+      "remote": "https://github.com/Aurora-0123/Mesorch.git",
+      "commit": "279e7842ecae2b0f5d234c0437322fb8a69f2117",
+      "role": "Modified stage-two localization workspace"
+    },
+    {
+      "name": "tgif-dataset-original",
+      "path": "repos/tgif-dataset-original",
+      "remote": "https://github.com/IDLabMedia/tgif-dataset.git",
+      "commit": "fc5c557bd1a2d49a5dabc3676a54cfc44798f4ea",
+      "role": "TGIF/TGIF2 dataset metadata and generation reference code"
+    },
+    {
+      "name": "mask-family-attribution",
+      "path": "repos/mask-family-attribution",
+      "remote": "https://github.com/LumixrM/mask-family-attribution.git",
+      "commit": "26f0eaf18a2dd799f32da9431afa29700791dd62",
+      "role": "Stage-three mask-guided family attribution code"
+    }
+  ]
+}
+

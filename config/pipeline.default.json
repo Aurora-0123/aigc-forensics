@@ -1,0 +1,18 @@
+{
+  "pipeline_version": "pipeline-v1",
+  "thresholds": {
+    "detection_probability": 0.8,
+    "localization_iou": 0.6,
+    "localization_pixel_f1": 0.75,
+    "attribution_confidence": 0.7
+  },
+  "families": ["SD2", "FLUX", "Firefly"],
+  "excluded_families": ["SDXL"],
+  "target_case_count": 500,
+  "target_family_quota": {
+    "SD2": 167,
+    "FLUX": 167,
+    "Firefly": 166
+  }
+}
+

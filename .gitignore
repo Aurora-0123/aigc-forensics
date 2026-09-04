@@ -1,0 +1,58 @@
+# Superpowers / IDE
+.superpowers/
+.codex/
+.worktrees/
+.npm-cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+dist/
+*.egg
+
+# Data / Assets / Outputs
+/data/
+/assets/
+/repos/
+/reports/
+/outputs/
+/runs/
+/logs/
+/artifacts/
+/aigc-forensics/
+/aigc-forensics-demo-only/
+/paper-deck/
+/paper_outputs/
+/tables and figures/
+
+# Model files
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+events.out.tfevents.*
+
+# Archives / zips
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Office documents
+*.pptx
+*.docx
+*.xlsx
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/node_modules/
+
+# Demo / Stage outputs
+stage2_measurement_demo600_download/
+stage2_measurement_figures/
